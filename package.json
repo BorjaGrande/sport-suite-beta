@@ -1,1 +1,0 @@
-{"name":"sport-suite-beta","version":"0.1.0-alpha.2","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"npm run build && node --test tests/*.test.mjs","serve":"node scripts/serve.mjs"},"devDependencies":{"typescript":"5.8.3"}}
