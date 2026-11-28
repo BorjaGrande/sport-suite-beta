@@ -1,0 +1,3 @@
+# Contratos candidatos de integración v2 — referencia
+
+Copia de los cinco JSON de F0.01. No son implementaciones y no se usan en la compilación. No deben interpretarse como contrato v2 aprobado ni compatible con las betas. F0.02 exige corregir duraciones transferibles, semántica de parciales acumulados, integridad de listas, metadatos de procedencia, identidad, seguridad y referencias antes de F3. No se abre ninguna URL ni se importan históricos privados. Las validaciones locales de temporizador respetan la fórmula TABATA con descanso final y el límite de 12 h, pero eso no constituye un adaptador de v1/v2.

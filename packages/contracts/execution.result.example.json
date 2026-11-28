@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "type": "execution.result",
+  "source": "contador-wod",
+  "correlationId": "00000000-0000-4000-8000-000000000001",
+  "payload": {
+    "executionRef": "00000000-0000-4000-8000-000000000002",
+    "workoutRef": "00000000-0000-4000-8000-000000000003",
+    "runId": "00000000-0000-4000-8000-000000000004",
+    "mode": "fortime",
+    "finishedAtMs": 1796035200000,
+    "elapsedMs": 60000,
+    "finishReason": "limit",
+    "splitsCount": 0,
+    "extraReps": 0,
+    "doneIntervals": 0,
+    "splitTimesMs": [],
+    "markedIntervals": []
+  }
+}

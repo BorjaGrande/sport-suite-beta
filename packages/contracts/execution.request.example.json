@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "type": "execution.request",
+  "source": "planner",
+  "correlationId": "00000000-0000-4000-8000-000000000001",
+  "payload": {
+    "executionRef": "00000000-0000-4000-8000-000000000002",
+    "workoutRef": "00000000-0000-4000-8000-000000000003",
+    "date": "2026-11-30",
+    "mode": "fortime",
+    "config": {
+      "capSeconds": 60,
+      "rounds": 1
+    },
+    "movements": [
+      {
+        "id": "air-squat",
+        "name": "Air Squat",
+        "amount": "6 reps"
+      }
+    ]
+  }
+}
