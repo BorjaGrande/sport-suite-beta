@@ -1,9 +1,13 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><title>Planner · WOD Suite / SPORT Suite</title><style>:root{font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#17262e;background:#f3f6f7;--panel:#fff;--line:#dce4e7;--muted:#52636e;--accent:#17645c;--soft:#e6f4f0}*{box-sizing:border-box}body{margin:0}header{background:#102a35;color:#fff}.shell{max-width:1320px;margin:auto;padding:20px 24px}.mast,.intro,.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.mast .muted{color:#bacbd2}.eyebrow,.tag{font-size:.72rem;letter-spacing:.09em;font-weight:700}.tag{border:1px solid #6c8b95;border-radius:20px;padding:8px 13px}h1{font-size:2.5rem;line-height:1.1;margin:8px 0}h2{font-size:1.2rem;margin:0 0 6px}h3{font-size:1rem;margin:5px 0}p{margin:4px 0 10px}.muted,footer{color:var(--muted);font-size:.88rem}.intro{margin:8px 0 18px}.stats{display:flex;gap:8px;flex-wrap:wrap}.stats div{min-width:100px;border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:var(--panel)}.stats strong{display:block;font-size:1.5rem}.stats small{color:var(--muted)}#status{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}#status[data-state=error]{border-color:#b74747;color:#a12323}.workspace{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(270px,1fr);gap:18px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.nav{display:flex;gap:5px}button,input,select,textarea{font:inherit;border:1px solid var(--line);border-radius:8px;padding:10px 12px;color:inherit;background:var(--panel)}button{cursor:pointer;min-height:44px}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #43958b;outline-offset:2px}.week{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.day{border:1px solid var(--line);border-radius:10px;padding:9px;min-height:105px;overflow-wrap:anywhere}.day-button{font-weight:600;width:100%;text-align:left;background:transparent}.day-button[aria-pressed=true]{background:var(--soft);border-color:var(--accent)}.empty{padding:8px}.session{border-left:3px solid var(--accent);padding:9px 10px;margin:9px 0;background:var(--soft);border-radius:5px}.sport{font-size:.73rem;text-transform:uppercase;letter-spacing:.07em;font-weight:700}.block{padding:8px 0;border-top:1px solid var(--line)}.block p{font-size:.82rem;margin:4px 0}summary{cursor:pointer;font-size:.85rem}form{display:flex;flex-direction:column;gap:8px}label{font-weight:600;font-size:.88rem;margin-top:5px}input,select,textarea{width:100%;min-width:0}.check{display:flex;align-items:center;gap:10px;font-weight:400}.check input{width:auto}.primary{background:var(--accent);color:white;border-color:var(--accent);font-weight:700;margin:5px 0}.footnote{margin-top:15px}footer{margin-top:24px}@media(max-width:800px){.workspace{grid-template-columns:1fr}.shell{padding:16px}.composer{grid-row:1}.week{grid-template-columns:1fr}.stats div{min-width:85px}.mast h1{font-size:2rem}}@media(prefers-color-scheme:dark){:root{color:#e1e9ed;background:#111b20;--panel:#1a2931;--line:#40515b;--muted:#b3c3cc;--accent:#238478;--soft:#183c3b}#status[data-state=error]{color:#ffb1b1}}
 /* F1.02: áreas seguras, fecha iOS y controles compactos */
 [hidden]{display:none!important}body{overflow-x:hidden}header .shell{padding-top:calc(20px + env(safe-area-inset-top,0px))}main.shell{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}.shell{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}input[type=date]{display:block;min-width:0;max-width:100%;width:100%;-webkit-appearance:none;appearance:none}input[type=date]::-webkit-date-and-time-value{text-align:left;min-height:1.5em}input,select,textarea{max-width:100%;font-size:16px}.panel{min-width:0;margin-bottom:14px}.toolbar{display:flex;gap:8px;align-items:end;flex-wrap:wrap;margin:10px 0}.toolbar label{flex:1 1 125px;min-width:0}.toolbar label.check{flex:0 1 auto;align-self:center}.toolbar button{flex:0 1 auto}.week{grid-template-columns:repeat(7,minmax(0,1fr))}.week.day-view{grid-template-columns:1fr}.week.month-view{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.month-view .day{min-height:76px;padding:3px}.month-view .day-button{font-size:.85rem;padding:5px;text-align:center}.month-view .session-count{font-size:.74rem;line-height:1.25;text-align:center}.outside{opacity:.65}.session{min-width:0}.session .toolbar button{font-size:.8rem;padding:6px;min-height:44px}.editor{scroll-margin-top:12px}.block-editor,.activity-editor,.program-card,.revision-card{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;min-width:0}.block-editor{background:var(--soft)}.activity-editor{background:var(--panel)}.field-row{display:flex;flex-wrap:wrap;gap:8px;align-items:end}.field-row>label{flex:1 1 130px;min-width:0}.field-row>button{flex:0 0 auto}.quantity-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:6px;align-items:end}.quantity-row label{min-width:0}#editor-error{color:#b43b3b}button.danger{border-color:#b74747;color:#a12323}.session p{overflow-wrap:anywhere}.stats div{min-width:0}.stats strong{font-size:1.4rem}.stats small{font-size:.75rem}@media(max-width:1050px){.week:not(.month-view):not(.day-view){grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.panel{padding:12px}.week:not(.month-view):not(.day-view){grid-template-columns:1fr}.stats{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.stats div{padding:9px}.mast{gap:6px}.eyebrow{letter-spacing:.04em}.month-view .day{min-height:62px}.month-view .day-button{font-size:.75rem}.month-view .session-count{font-size:.7rem}.toolbar button{font-size:.9rem}.shell{max-width:100%}}@media(prefers-color-scheme:dark){#editor-error,button.danger{color:#ffb1b1}}
-</style></head><body><header><div class="shell mast"><div><p class="eyebrow">WOD SUITE / SPORT SUITE · NOMBRE PROVISIONAL</p><h1>Planner</h1><p class="muted">F1.02 · <span id="version"></span> · Entorno sintético</p></div><span class="tag">LOCAL · SIN INTEGRACIONES</span></div></header><main class="shell"><div class="intro"><div><h2>Programación deportiva</h2><p class="muted">Sólo datos ficticios. No hay sincronización ni copia automática.</p></div><div class="stats"><div><small>Programas activos</small><strong id="program-count">—</strong></div><div><small>Borradores</small><strong id="session-count">—</strong></div><div><small>Eventos</small><strong id="event-count">—</strong></div></div></div><nav class="toolbar" aria-label="Secciones"><button id="tab-calendar" class="primary">Calendario</button><button id="tab-programs">Programas</button><button id="new-session">+ Sesión</button></nav><p id="status" role="status" aria-live="polite">Preparando almacenamiento…</p><div id="calendar-panel" class="panel"><div class="calendar-head"><div><h2 id="week-title">Calendario</h2><p class="muted" id="week-range"></p></div><div class="nav"><button id="previous" aria-label="Anterior">‹</button><button id="today">Hoy</button><button id="next" aria-label="Siguiente">›</button></div></div><div class="toolbar"><label>Vista <select id="view"><option value="week">Semana</option><option value="day">Día</option><option value="month">Mes</option></select></label><label>Fecha <input id="focus-date" type="date" min="1900-01-01" max="9998-12-31"></label><label>Programa <select id="filter"></select></label><label class="check"><input type="checkbox" id="show-archived"> Archivadas</label></div><div id="week" class="week"></div></div><section class="panel" id="programs-panel" hidden><div class="calendar-head"><h2>Programas deportivos</h2><button id="new-program">+ Programa</button></div><div id="program-list"></div></section><section class="panel editor" id="program-editor" hidden><h2 id="program-heading">Programa</h2><form id="program-form"><label for="program-name">Nombre</label><input id="program-name" maxlength="140" required><label for="sport">Disciplina</label><select id="sport"><option value="crossfit">CrossFit</option><option value="rugby">Rugby</option></select><label for="program-objective">Objetivo</label><textarea id="program-objective" maxlength="2000"></textarea><div class="toolbar"><button class="primary" type="submit">Guardar programa</button><button type="button" id="cancel-program">Cancelar</button></div></form></section><section class="panel editor" id="session-editor" hidden><div class="calendar-head"><h2 id="editor-heading">Nueva sesión</h2><span id="edit-state" class="muted"></span></div><form id="draft-form"><label for="program">Programa</label><select id="program" required></select><p class="muted" id="profile-description"></p><label for="date">Fecha</label><input id="date" type="date" min="1900-01-01" max="9998-12-31" required><label for="title">Título</label><input id="title" maxlength="140" required><label for="objective">Objetivo</label><textarea id="objective" maxlength="2000" rows="2"></textarea><label for="reason">Motivo del cambio (obligatorio al editar)</label><input id="reason" maxlength="300"><div class="toolbar"><button type="button" id="example">Cargar ejemplo</button><button type="button" id="add-block">+ Bloque</button></div><div id="blocks"></div><p id="editor-error" role="alert"></p><div class="toolbar"><button type="submit" id="save" class="primary">Guardar borrador</button><button type="button" id="cancel-session">Cancelar</button></div></form></section><section class="panel" id="history-panel" hidden><div class="calendar-head"><h2>Historial de revisiones</h2><button id="close-history">Cerrar</button></div><div id="history-list"></div></section><footer>Core 0.1 · IndexedDB v1 · Sin conexión a Contador WOD ni Generador WOD. Guardado explícito; los cambios no guardados no persisten.</footer></main><script type="module">
+/* Alpha 2.1: compact editor and month grid */
+.type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:5px}.type-option{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;margin:0;font-weight:400}.type-option input{width:auto}.fold-body{padding-top:6px}.block-editor,.activity-editor{padding:9px;margin:7px 0}.block-editor>summary,.activity-editor>summary{font-weight:700;font-size:.95rem;min-height:44px;padding:12px 4px;overflow-wrap:anywhere}.compact-tools{gap:5px;margin:4px 0}.compact-tools button{font-size:.8rem;min-height:44px;padding:6px 9px}.time-fields{border:0;padding:0;margin:6px 0;display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}.time-fields legend{font-weight:600;font-size:.88rem}.time-fields label{margin:0}.session-summary{font-size:.85rem;padding:8px;border-radius:8px;background:var(--soft);margin:4px 0}.savebar{position:sticky;bottom:0;z-index:3;background:var(--panel);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px));margin:0}.savebar .primary{flex:1}.month-view .day{min-height:0;padding:0;border:0;overflow-wrap:normal}.month-view .day-button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:3px;min-height:56px;padding:5px 0;position:relative;text-align:center}.month-marks{display:flex;align-items:center;justify-content:center;gap:2px}.sport-dot{width:7px;height:7px;border-radius:50%;display:inline-block;flex:none}.month-count{font-size:.7rem;line-height:1}.month-legend{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;font-size:.75rem}.month-legend>span{display:flex;align-items:center;gap:4px}.month-view .day-button[aria-pressed=true]{border:2px solid var(--accent)}dialog{width:min(440px,calc(100% - 32px));max-height:85dvh;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--panel);color:inherit}dialog::backdrop{background:rgba(0,0,0,.52)}dialog .toolbar{justify-content:flex-end}#discipline-error{color:#b43b3b}#reason-field label{display:block}#reason-field input{margin-top:5px}hr{border:0;border-top:1px solid var(--line);margin:20px 0}@media(max-width:650px){.week.month-view{gap:3px}.month-view .day-button{min-height:56px}.quantity-row{grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) auto}.quantity-row button{padding:5px 8px}.block-editor,.activity-editor{padding:7px}.time-fields input{padding:8px}.savebar button{margin:0}}@media(prefers-color-scheme:dark){#discipline-error{color:#ffb1b1}}
+@supports(overflow:clip){body{overflow-x:clip}}.savebar{box-shadow:0 -4px 12px rgba(0,0,0,.06)}
+.savebar .session-summary{flex:1 0 100%;margin:0;min-width:0}.savebar .session-summary:empty{display:none}
+</style></head><body><header><div class="shell mast"><div><p class="eyebrow">WOD SUITE / SPORT SUITE · NOMBRE PROVISIONAL</p><h1>Planner</h1><p class="muted">F1.02-M · <span id="version"></span> · Entorno sintético</p></div><span class="tag">LOCAL · SIN INTEGRACIONES</span></div></header><main class="shell"><div class="intro"><div><h2>Programación deportiva</h2><p class="muted">Sólo datos ficticios. No hay sincronización ni copia automática.</p></div><div class="stats"><div><small>Programas activos</small><strong id="program-count">—</strong></div><div><small>Borradores</small><strong id="session-count">—</strong></div><div><small>Eventos</small><strong id="event-count">—</strong></div></div></div><nav class="toolbar" aria-label="Secciones"><button id="tab-calendar" class="primary">Calendario</button><button id="tab-programs">Programas</button><button id="new-session">+ Sesión</button></nav><p id="status" role="status" aria-live="polite">Preparando almacenamiento…</p><div id="calendar-panel" class="panel"><div class="calendar-head"><div><h2 id="week-title">Calendario</h2><p class="muted" id="week-range"></p></div><div class="nav"><button id="previous" aria-label="Anterior">‹</button><button id="today">Hoy</button><button id="next" aria-label="Siguiente">›</button></div></div><div class="toolbar"><label>Vista <select id="view"><option value="week">Semana</option><option value="day">Día</option><option value="month">Mes</option></select></label><label>Fecha <input id="focus-date" type="date" min="1900-01-01" max="9998-12-31"></label><label>Programa <select id="filter"></select></label><label class="check"><input type="checkbox" id="show-archived"> Archivadas</label></div><div id="week" class="week"></div></div><section class="panel" id="programs-panel" hidden><div class="calendar-head"><h2>Programas deportivos</h2><button id="new-program">+ Programa</button></div><div id="program-list"></div><hr><div class="calendar-head"><h2>Disciplinas deportivas</h2><button id="new-discipline">+ Disciplina</button></div><div id="discipline-list"></div></section><section class="panel editor" id="discipline-editor" hidden><h2 id="discipline-heading">Disciplina</h2><form id="discipline-form"><label for="discipline-name">Nombre</label><input id="discipline-name" required maxlength="80"><label for="discipline-description">Descripción</label><textarea id="discipline-description" maxlength="1000" rows="2"></textarea><p class="muted">Selecciona tipos de bloque. Los tipos ya guardados se conservan para proteger el historial. Las unidades ya guardadas tampoco se pueden retirar.</p><div id="discipline-types" class="type-grid"></div><h3>Unidades disponibles</h3><div id="discipline-units" class="type-grid"></div><p id="discipline-error" role="alert"></p><div class="toolbar"><button class="primary" type="submit">Guardar disciplina</button><button type="button" id="cancel-discipline">Cancelar</button></div></form></section><section class="panel editor" id="program-editor" hidden><h2 id="program-heading">Programa</h2><form id="program-form"><label for="program-name">Nombre</label><input id="program-name" maxlength="140" required><label for="sport">Disciplina</label><select id="sport"><option value="crossfit">CrossFit</option><option value="rugby">Rugby</option></select><label for="program-objective">Objetivo</label><textarea id="program-objective" maxlength="2000"></textarea><div class="toolbar"><button class="primary" type="submit">Guardar programa</button><button type="button" id="cancel-program">Cancelar</button></div></form></section><section class="panel editor" id="session-editor" hidden><div class="calendar-head"><h2 id="editor-heading">Nueva sesión</h2><span id="edit-state" class="muted"></span></div><form id="draft-form"><label for="program">Programa</label><select id="program" required></select><p class="muted" id="profile-description"></p><label for="date">Fecha</label><input id="date" type="date" min="1900-01-01" max="9998-12-31" required><label for="title">Título</label><input id="title" maxlength="140" required><label for="objective">Objetivo</label><textarea id="objective" maxlength="2000" rows="2"></textarea><div id="reason-field" hidden><label for="reason">Motivo del cambio (opcional; se registra uno automático si lo dejas vacío)</label><input id="reason" maxlength="300"></div><div class="toolbar"><button type="button" id="example">Cargar ejemplo</button><button type="button" id="add-block">+ Bloque</button></div><div id="blocks"></div><p id="editor-error" role="alert"></p><div class="toolbar savebar"><p id="session-summary" class="session-summary" aria-live="polite"></p><button type="submit" id="save" class="primary">Guardar borrador</button><button type="button" id="cancel-session">Cancelar</button></div></form></section><section class="panel" id="history-panel" hidden><div class="calendar-head"><h2>Historial de revisiones</h2><button id="close-history">Cerrar</button></div><div id="history-list"></div></section><footer>Core 0.1 · IndexedDB v1 · Sin conexión a Contador WOD ni Generador WOD. Guardado explícito; los cambios no guardados no persisten.</footer></main><dialog id="action-dialog" aria-labelledby="dialog-title"><form method="dialog"><h2 id="dialog-title">Confirmar</h2><p id="dialog-text"></p><div id="dialog-reason-wrap" hidden><label for="dialog-reason">Motivo (opcional)</label><input id="dialog-reason" maxlength="300"></div><div class="toolbar"><button value="cancel" type="submit">Cancelar</button><button value="accept" class="primary" type="submit">Aceptar</button></div></form></dialog><script type="module">
 // packages/core/model.js
-const VERSION = '0.1.0-alpha.2';
+const VERSION = '0.1.0-alpha.2.1';
 const SCHEMA_VERSION = 1;
 const uuid = () => crypto.randomUUID();
 const isUUID = (v) => typeof v === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(v);
@@ -19,6 +23,17 @@ function monthDays(s) { if (!isCivilDate(s))
     result.push(day); return result; }
 function moveMonth(s, n) { if (!isCivilDate(s) || !Number.isInteger(n))
     throw Error('Fecha inválida'); const d = new Date(s.slice(0, 7) + '-01T12:00:00Z'); d.setUTCMonth(d.getUTCMonth() + n); const first = d.toISOString().slice(0, 10); const last = new Date(d); last.setUTCMonth(last.getUTCMonth() + 1); last.setUTCDate(0); return first.slice(0, 8) + String(Math.min(Number(s.slice(8)), last.getUTCDate())).padStart(2, '0'); }
+// Presentation conversion only; persistence remains integer seconds. Empty fields mean unspecified.
+function splitSeconds(value) { return value == null ? ['', ''] : [String(Math.floor(value / 60)), String(value % 60)]; }
+function joinSeconds(minutes, seconds) { if (minutes === '' && seconds === '')
+    return undefined; const m = Number(minutes), s = Number(seconds); return Number.isInteger(m) && Number.isInteger(s) && m >= 0 && s >= 0 && s < 60 ? m * 60 + s : NaN; }
+function summarizeBlocks(blocks) { let seconds = 0, unknown = 0, activities = 0; for (const b of blocks) {
+    activities += b.activities.length;
+    if (b.duration_s === null || !Number.isFinite(b.duration_s))
+        unknown++;
+    else
+        seconds += b.duration_s;
+} return { blocks: blocks.length, activities, seconds, unknown }; }
 
 // packages/sports/profiles.js
 
@@ -47,14 +62,16 @@ function timerDuration(t) { switch (t.mode) {
     case 'tabata': return t.blocks * t.rounds_per_block * (t.work_s + t.rest_s) + (t.blocks - 1) * t.between_blocks_s;
 } }
 const units = ['reps', 'sets', 'm', 's', 'kg', 'percent_1rm', 'rpe', 'W', 's/km', 's/100m'];
-function validateBlocks(sport, blocks) { const p = PROFILES[sport]; if (!p)
+function validateBlocks(sport, blocks, profile) { const p = profile ?? builtinProfile(sport); if (p && p.code !== sport)
+    return ['Perfil incompatible']; if (!p)
     return ['Perfil no soportado']; if (!Array.isArray(blocks) || blocks.length > 50)
     return ['Máximo 50 bloques']; const errs = []; const ids = new Set(); const id = (v) => { if (!isUUID(v) || ids.has(v))
     errs.push('ID de bloque/actividad inválido o repetido'); ids.add(v); }; blocks.forEach((b, i) => { if (!b || typeof b !== 'object') {
     errs.push('Bloque inválido');
     return;
 } id(b.id); if (b.position !== i || b.profile_version !== 1 || !p.allowedBlockTypes.includes(b.type))
-    errs.push(`Bloque ${i + 1}: tipo, orden o perfil inválido`); if (b.duration_s !== null && !integer(b.duration_s, 0, 86400))
+    errs.push(`Bloque ${i + 1}: tipo, orden o perfil inválido`); if (b.label !== undefined && (typeof b.label !== 'string' || !b.label.trim() || b.label.length > 100))
+    errs.push('Nombre de bloque inválido'); if (b.duration_s !== null && !integer(b.duration_s, 0, 86400))
     errs.push('Duración inválida'); if (b.timer) {
     if (sport !== 'crossfit' || b.type !== 'wod')
         errs.push('Cronómetro sólo admitido en WOD CrossFit');
@@ -72,7 +89,7 @@ function validateBlocks(sport, blocks) { const p = PROFILES[sport]; if (!p)
     errs.push('Cantidades inválidas');
     return;
 } for (const q of a.quantities) {
-    if (!q || !units.includes(q.unit) || !Number.isFinite(q.value) || q.value < 0 || (['reps', 'sets'].includes(q.unit) && !Number.isInteger(q.value)) || (q.unit === 'rpe' && (q.value < 1 || q.value > 10)))
+    if (!q || !(p.allowedUnits ?? units).includes(q.unit) || !Number.isFinite(q.value) || q.value < 0 || (['reps', 'sets'].includes(q.unit) && !Number.isInteger(q.value)) || (q.unit === 'rpe' && (q.value < 1 || q.value > 10)))
         errs.push('Cantidad o unidad inválida');
 } }); }); return errs; }
 function demoBlocks(sport) { const b = (position, type, duration_s, name, quantities = []) => ({ id: uuid(), position, type, duration_s, profile_version: 1, activities: [{ id: uuid(), position: 0, name, quantities }] }); if (sport === 'crossfit') {
@@ -80,16 +97,46 @@ function demoBlocks(sport) { const b = (position, type, duration_s, name, quanti
     wod.timer = { mode: 'amrap', duration_s: 480 };
     wod.activities.push({ id: uuid(), position: 1, name: 'Sit-up', quantities: [{ value: 8, unit: 'reps' }] });
     return [b(0, 'warmup', 300, 'Movilidad dinámica'), b(1, 'strength', null, 'Sentadilla', [{ value: 3, unit: 'sets' }, { value: 5, unit: 'reps' }]), wod];
-} return [b(0, 'warmup', 300, 'Activación dinámica'), b(1, 'power', null, 'Aceleración', [{ value: 4, unit: 'sets' }, { value: 10, unit: 'm' }]), b(2, 'technical', 600, 'Técnica colectiva'), b(3, 'cooldown', 300, 'Vuelta a la calma')]; }
+} if (sport !== 'rugby')
+    return []; return [b(0, 'warmup', 300, 'Activación dinámica'), b(1, 'power', null, 'Aceleración', [{ value: 4, unit: 'sets' }, { value: 10, unit: 'm' }]), b(2, 'technical', 600, 'Técnica colectiva'), b(3, 'cooldown', 300, 'Vuelta a la calma')]; }
+function builtinProfile(code) { return Object.hasOwn(PROFILES, code) ? PROFILES[code] : undefined; }
+function resolveProfile(code, custom = []) { return builtinProfile(code) ?? custom.find(p => p.code === code); }
+const disciplineKey = (tenant, code) => `discipline:${tenant}:${code}`;
+function changeDiscipline(org, input, previous, now = new Date()) {
+    if (org.kind !== 'demo' || org.data_class !== 'synthetic' || org.id !== org.tenant_id || !isUUID(org.id) || previous && previous.tenant_id !== org.id)
+        throw Error('Organización incompatible');
+    const label = input.label.trim();
+    if (!label || label.length > 80 || input.description.length > 1000)
+        throw Error('Nombre o descripción inválidos');
+    const types = [...new Set(input.allowedBlockTypes)];
+    if (!types.length || types.some(t => !Object.hasOwn(BLOCK_LABELS, t)))
+        throw Error('Selecciona tipos de bloque válidos');
+    if (previous && previous.allowedBlockTypes.some(t => !types.includes(t)))
+        throw Error('No se pueden retirar tipos existentes: protege las revisiones históricas.');
+    const selectedUnits = [...new Set(input.allowedUnits ?? previous?.allowedUnits ?? units)];
+    if (!selectedUnits.length || selectedUnits.some(u => !units.includes(u)))
+        throw Error('Selecciona unidades válidas');
+    if (previous && (previous.allowedUnits ?? units).some(u => !selectedUnits.includes(u)))
+        throw Error('No se pueden retirar unidades existentes: protege las revisiones históricas.');
+    const code = previous?.code ?? 'custom-' + uuid(), id = previous?.id ?? uuid();
+    const discipline = { id, tenant_id: org.id, code, label, description: input.description.trim(), allowedBlockTypes: types, allowedUnits: selectedUnits, version: 1, revision: (previous?.revision ?? 0) + 1, archived: !!input.archived };
+    const ts = now.toISOString(), type = !previous ? 'discipline.created' : discipline.archived && !previous.archived ? 'discipline.archived' : !discipline.archived && previous.archived ? 'discipline.restored' : 'discipline.updated';
+    const event = { event_id: uuid(), schema_version: 1, tenant_id: org.id, aggregate_type: 'discipline', aggregate_id: id, aggregate_version: discipline.revision, event_type: type, occurred_at: ts, recorded_at: ts, source: 'planner', data_class: 'synthetic', payload: {} };
+    return { discipline, event };
+}
+function blockName(b) { return b.label || BLOCK_LABELS[b.type] || b.type; }
+function disciplineColor(code) { const colors = ['#176b83', '#a65a25', '#7555a8', '#367a4c', '#b14d69', '#776923']; let n = 0; for (const c of code)
+    n = (n * 31 + c.charCodeAt(0)) >>> 0; return colors[n % colors.length]; }
 
 // packages/core/domain.js
 
 
-function createDraft(input, org, program, now = new Date()) { if (program.archived || org.kind !== 'demo' || org.data_class !== 'synthetic' || org.id !== org.tenant_id || !isUUID(org.id) || input.tenant_id !== org.id || program.tenant_id !== org.id || input.program_id !== program.id || !isUUID(program.id))
+function createDraft(input, org, program, now = new Date(), profile) { if (program.archived || org.kind !== 'demo' || org.data_class !== 'synthetic' || org.id !== org.tenant_id || !isUUID(org.id) || input.tenant_id !== org.id || program.tenant_id !== org.id || input.program_id !== program.id || !isUUID(program.id))
     throw Error('Organización o programa incompatible'); if (!isCivilDate(input.local_date) || typeof input.title !== 'string' || !input.title.trim() || input.title.length > 140 || typeof input.objective !== 'string' || input.objective.length > 2000)
-    throw Error('Fecha, título u objetivo inválidos'); const errors = validateBlocks(program.sport_code, input.blocks); if (errors.length)
-    throw Error(errors.join('; ')); const id = uuid(), rev = uuid(), ts = now.toISOString(); return { session: { id, tenant_id: org.id, program_id: program.id, local_date: input.local_date, current_revision_id: rev, status: 'draft' }, revision: { id: rev, tenant_id: org.id, session_id: id, number: 1, title: input.title.trim(), objective: input.objective, sport_code: program.sport_code, state: 'draft', local_date: input.local_date, program_id: program.id, program_name: program.name, created_at: ts, reason: 'Creación inicial', blocks: structuredClone(input.blocks) }, event: { event_id: uuid(), schema_version: 1, tenant_id: org.id, aggregate_type: 'session', aggregate_id: id, aggregate_version: 1, event_type: 'session.created', occurred_at: ts, recorded_at: ts, source: 'planner', data_class: 'synthetic', payload: { revision_id: rev } } }; }
-function reviseSession(input, org, program, current, previous, expected, action, reason, now = new Date()) {
+    throw Error('Fecha, título u objetivo inválidos'); if (profile && 'tenant_id' in profile && profile.tenant_id !== org.id)
+    throw Error('Disciplina de otra organización'); const errors = validateBlocks(program.sport_code, input.blocks, profile); if (errors.length)
+    throw Error(errors.join('; ')); const id = uuid(), rev = uuid(), ts = now.toISOString(); return { session: { id, tenant_id: org.id, program_id: program.id, local_date: input.local_date, current_revision_id: rev, status: 'draft' }, revision: { id: rev, tenant_id: org.id, session_id: id, number: 1, title: input.title.trim(), objective: input.objective, sport_code: program.sport_code, sport_label: (profile ?? builtinProfile(program.sport_code))?.label, state: 'draft', local_date: input.local_date, program_id: program.id, program_name: program.name, created_at: ts, reason: 'Creación inicial', blocks: structuredClone(input.blocks) }, event: { event_id: uuid(), schema_version: 1, tenant_id: org.id, aggregate_type: 'session', aggregate_id: id, aggregate_version: 1, event_type: 'session.created', occurred_at: ts, recorded_at: ts, source: 'planner', data_class: 'synthetic', payload: { revision_id: rev } } }; }
+function reviseSession(input, org, program, current, previous, expected, action, reason, now = new Date(), profile) {
     if (current.current_revision_id !== expected || previous.id !== expected || previous.session_id !== current.id || previous.tenant_id !== org.id || current.tenant_id !== org.id)
         throw Error('La sesión ha cambiado. Recarga antes de editar.');
     if (!reason.trim() || reason.length > 300)
@@ -102,7 +149,7 @@ function reviseSession(input, org, program, current, previous, expected, action,
         throw Error('Todos los bloques publicados deben tener actividades.');
     if (action === 'archived' && current.status === 'archived')
         throw Error('Sesión ya archivada.');
-    const d = createDraft(input, org, action === 'archived' ? { ...program, archived: false } : program, now);
+    const d = createDraft(input, org, action === 'archived' ? { ...program, archived: false } : program, now, profile);
     if (previous.sport_code !== program.sport_code)
         throw Error('No se puede cambiar de disciplina en una sesión existente. Crea una nueva.');
     const state = action === 'published' ? 'published' : action === 'archived' ? 'archived' : 'draft';
@@ -111,11 +158,13 @@ function reviseSession(input, org, program, current, previous, expected, action,
     const event = { ...d.event, aggregate_id: current.id, aggregate_version: revision.number, event_type: `session.${action}` };
     return { session, revision, event };
 }
-function changeProgram(org, input, previous, hasSessions = false, now = new Date()) {
+function changeProgram(org, input, previous, hasSessions = false, now = new Date(), profile) {
     if (org.kind !== 'demo' || org.data_class !== 'synthetic' || org.id !== org.tenant_id || !isUUID(org.id) || previous && previous.tenant_id !== org.id)
         throw Error('Organización incompatible');
-    if (!input.name.trim() || input.name.length > 140 || input.objective.length > 2000 || !['crossfit', 'rugby'].includes(input.sport_code))
+    if (!input.name.trim() || input.name.length > 140 || input.objective.length > 2000 || !(profile ?? builtinProfile(input.sport_code)) || (profile && profile.code !== input.sport_code))
         throw Error('Nombre, objetivo o deporte inválido');
+    if (profile && 'tenant_id' in profile && profile.tenant_id !== org.id)
+        throw Error('Disciplina de otra organización');
     if (previous && hasSessions && previous.sport_code !== input.sport_code)
         throw Error('No se puede cambiar el deporte de un programa con sesiones.');
     const program = { id: previous?.id ?? uuid(), tenant_id: org.id, name: input.name.trim(), sport_code: input.sport_code, objective: input.objective, archived: !!input.archived, version: (previous?.version ?? (previous ? 1 : 0)) + 1 };
@@ -126,6 +175,7 @@ function changeProgram(org, input, previous, hasSessions = false, now = new Date
 }
 
 // modules/planner/repository.js
+
 
 
 const DB_NAME = 'sport-suite-planner-v1';
@@ -157,19 +207,29 @@ async function openRepository(name = DB_NAME) {
         resolve(r.result); }; r.onerror = () => reject(r.error ?? Error('No se puede abrir IndexedDB')); });
     db.onversionchange = () => db.close();
     const all = (tx, s) => req(tx.objectStore(s).getAll());
+    const custom = async (tx, tenant) => (await all(tx, 'settings')).flatMap(x => x.discipline?.tenant_id === tenant ? [x.discipline] : []);
+    const lookup = async (tx, tenant, code) => builtinProfile(code) ?? resolveProfile(code, await custom(tx, tenant));
     return { async initialize() { await transact(db, ['settings', 'organizations', 'programs'], 'readwrite', async (tx) => { const settings = tx.objectStore('settings'); if (await req(settings.get('initialized')))
             return; const id = uuid(); const org = { id, tenant_id: id, name: 'Organización de prueba', kind: 'demo', timezone: 'Europe/Madrid', data_class: 'synthetic' }; const programs = [{ id: uuid(), tenant_id: id, name: 'CrossFit · Demo', sport_code: 'crossfit', objective: 'Validación sintética' }, { id: uuid(), tenant_id: id, name: 'Rugby · Demo', sport_code: 'rugby', objective: 'Validación sintética' }]; tx.objectStore('organizations').add(org); for (const p of programs)
-            tx.objectStore('programs').add(p); settings.add({ id: 'initialized', schema_version: 1 }); }); }, async snapshot(tenantId) { return transact(db, ['organizations', 'programs', 'sessions', 'revisions', 'events'], 'readonly', async (tx) => { const [organizations, programs, sessions, revisions, events] = await Promise.all([all(tx, 'organizations'), all(tx, 'programs'), all(tx, 'sessions'), all(tx, 'revisions'), all(tx, 'events')]); const scoped = (xs) => tenantId ? xs.filter(x => x.tenant_id === tenantId) : xs; return { organizations: scoped(organizations), programs: scoped(programs), sessions: scoped(sessions), revisions: scoped(revisions), events: scoped(events) }; }); }, async create(input) { return transact(db, ['organizations', 'programs', 'sessions', 'revisions', 'events'], 'readwrite', async (tx) => { const [org, program] = await Promise.all([req(tx.objectStore('organizations').get(input.tenant_id)), req(tx.objectStore('programs').get(input.program_id))]); if (!org || !program)
+            tx.objectStore('programs').add(p); settings.add({ id: 'initialized', schema_version: 1 }); }); }, async snapshot(tenantId) { return transact(db, ['organizations', 'programs', 'sessions', 'revisions', 'events', 'settings'], 'readonly', async (tx) => { const [organizations, programs, sessions, revisions, events, settings] = await Promise.all([all(tx, 'organizations'), all(tx, 'programs'), all(tx, 'sessions'), all(tx, 'revisions'), all(tx, 'events'), all(tx, 'settings')]); const scoped = (xs) => tenantId ? xs.filter(x => x.tenant_id === tenantId) : xs; return { organizations: scoped(organizations), programs: scoped(programs), sessions: scoped(sessions), revisions: scoped(revisions), events: scoped(events), disciplines: scoped(settings.flatMap(x => x.discipline ? [x.discipline] : [])) }; }); }, async create(input) { return transact(db, ['organizations', 'programs', 'sessions', 'revisions', 'events', 'settings'], 'readwrite', async (tx) => { const [org, program] = await Promise.all([req(tx.objectStore('organizations').get(input.tenant_id)), req(tx.objectStore('programs').get(input.program_id))]); if (!org || !program)
             throw Error('No existe la organización o programa'); if (await req(tx.objectStore('sessions').count()) >= 1000)
-            throw Error('Límite local de 1000 sesiones alcanzado'); const d = createDraft(input, org, program); tx.objectStore('sessions').add(d.session); tx.objectStore('revisions').add(d.revision); tx.objectStore('events').add(d.event); return d.session; }); }, async revise(input, id, expected, action, reason) { return transact(db, ['organizations', 'programs', 'sessions', 'revisions', 'events'], 'readwrite', async (tx) => { const [org, program, current] = await Promise.all([req(tx.objectStore('organizations').get(input.tenant_id)), req(tx.objectStore('programs').get(input.program_id)), req(tx.objectStore('sessions').get(id))]); if (!org || !program || !current)
+            throw Error('Límite local de 1000 sesiones alcanzado'); const profile = await lookup(tx, org.id, program.sport_code); if (!profile || 'archived' in profile && profile.archived)
+            throw Error('Disciplina no disponible'); const d = createDraft(input, org, program, new Date(), profile); tx.objectStore('sessions').add(d.session); tx.objectStore('revisions').add(d.revision); tx.objectStore('events').add(d.event); return d.session; }); }, async revise(input, id, expected, action, reason) { return transact(db, ['organizations', 'programs', 'sessions', 'revisions', 'events', 'settings'], 'readwrite', async (tx) => { const [org, program, current] = await Promise.all([req(tx.objectStore('organizations').get(input.tenant_id)), req(tx.objectStore('programs').get(input.program_id)), req(tx.objectStore('sessions').get(id))]); if (!org || !program || !current)
             throw Error('Referencia no encontrada'); const previous = await req(tx.objectStore('revisions').get(current.current_revision_id)); if (!previous)
-            throw Error('Revisión no encontrada'); const d = reviseSession(input, org, program, current, previous, expected, action, reason); if (previous.local_date === undefined || previous.program_id === undefined) {
+            throw Error('Revisión no encontrada'); const profile = await lookup(tx, org.id, program.sport_code); if (!profile)
+            throw Error('Disciplina no disponible'); const d = reviseSession(input, org, program, current, previous, expected, action, reason, new Date(), profile); if (previous.local_date === undefined || previous.program_id === undefined) {
             const oldProgram = await req(tx.objectStore('programs').get(current.program_id));
             tx.objectStore('revisions').put({ ...previous, local_date: previous.local_date ?? current.local_date, program_id: previous.program_id ?? current.program_id, program_name: previous.program_name ?? oldProgram?.name });
-        } tx.objectStore('sessions').put(d.session); tx.objectStore('revisions').add(d.revision); tx.objectStore('events').add(d.event); return d.session; }); }, async saveProgram(tenant, input, id, expected) { return transact(db, ['organizations', 'programs', 'sessions', 'events'], 'readwrite', async (tx) => { const org = await req(tx.objectStore('organizations').get(tenant)); if (!org)
+        } tx.objectStore('sessions').put(d.session); tx.objectStore('revisions').add(d.revision); tx.objectStore('events').add(d.event); return d.session; }); }, async saveProgram(tenant, input, id, expected) { return transact(db, ['organizations', 'programs', 'sessions', 'events', 'settings'], 'readwrite', async (tx) => { const org = await req(tx.objectStore('organizations').get(tenant)); if (!org)
             throw Error('Organización inexistente'); const previous = id ? await req(tx.objectStore('programs').get(id)) : undefined; if (id && (!previous || (previous.version ?? 1) !== expected))
-            throw Error('Programa modificado. Recarga y vuelve a editar.'); const sessions = await all(tx, 'sessions'); const d = changeProgram(org, input, previous, sessions.some(s => s.program_id === id)); if (!previous && await req(tx.objectStore('programs').count()) >= 200)
-            throw Error('Límite de programas alcanzado'); tx.objectStore('programs').put(d.program); tx.objectStore('events').add(d.event); return d.program; }); }, close() { db.close(); } };
+            throw Error('Programa modificado. Recarga y vuelve a editar.'); const sessions = await all(tx, 'sessions'); const profile = await lookup(tx, tenant, input.sport_code); if (!profile || 'archived' in profile && profile.archived && !input.archived)
+            throw Error('Disciplina no disponible'); const d = changeProgram(org, input, previous, sessions.some(s => s.program_id === id), new Date(), profile); if (!previous && await req(tx.objectStore('programs').count()) >= 200)
+            throw Error('Límite de programas alcanzado'); tx.objectStore('programs').put(d.program); tx.objectStore('events').add(d.event); return d.program; }); }, async saveDiscipline(tenant, input, code, expected) { return transact(db, ['organizations', 'programs', 'settings', 'events'], 'readwrite', async (tx) => { const org = await req(tx.objectStore('organizations').get(tenant)); if (!org)
+            throw Error('Organización inexistente'); const list = await custom(tx, tenant); const previous = code ? list.find(x => x.code === code) : undefined; if (code && (!previous || previous.revision !== expected))
+            throw Error('Disciplina modificada o no editable'); if (!previous && list.length >= 100)
+            throw Error('Límite de disciplinas alcanzado'); if (input.archived && previous && (await all(tx, 'programs')).some(p => p.tenant_id === tenant && p.sport_code === code && !p.archived))
+            throw Error('Archiva primero los programas activos de esta disciplina.'); const normalized = input.label.trim().toLocaleLowerCase('es'); if ([...Object.values({ crossfit: builtinProfile('crossfit'), rugby: builtinProfile('rugby') }), ...list].some(x => x.code !== code && x.label.toLocaleLowerCase('es') === normalized))
+            throw Error('Ya existe una disciplina con ese nombre.'); const d = changeDiscipline(org, input, previous); tx.objectStore('settings').put({ id: disciplineKey(tenant, d.discipline.code), discipline: d.discipline }); tx.objectStore('events').add(d.event); return d.discipline; }); }, close() { db.close(); } };
 }
 
 // apps/web/main.js
@@ -189,22 +249,29 @@ const field = (v, type = 'text', on, max) => { const i = el('input'); i.type = t
 const choose = (v, options, on) => { const s = el('select'); for (const [id, t] of options)
     s.append(option(id, t)); s.value = v; s.onchange = () => { on(s.value); dirty = true; }; return s; };
 const unitLabels = { reps: 'reps', sets: 'series', m: 'm', s: 's', kg: 'kg', percent_1rm: '% 1RM', rpe: 'RPE objetivo', W: 'W', 's/km': 's/km', 's/100m': 's/100 m' };
+const unitOptions = { reps: 'Repeticiones (reps)', sets: 'Series', m: 'Metros (m)', s: 'Segundos (s)', kg: 'Kilogramos (kg)', percent_1rm: 'Porcentaje de 1RM (%)', rpe: 'Esfuerzo RPE (1–10)', W: 'Vatios (W)', 's/km': 'Ritmo (s/km)', 's/100m': 'Ritmo (s/100 m)' };
 const duration = (s) => s === null ? '' : s < 60 ? `${s} s` : `${Math.floor(s / 60)} min${s % 60 ? ` ${s % 60} s` : ''}`;
 const fmt = (s) => new Intl.DateTimeFormat('es-ES', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(s + 'T12:00:00Z'));
-let repo, snapshot, tenant = '', focus = '', blocks = [], editing, editingProgram, dirty = false, busy = false, previousProgram = '', restoreFrom;
+let repo, snapshot, tenant = '', focus = '', blocks = [], editing, editingProgram, dirty = false, busy = false, previousProgram = '', restoreFrom, editingDiscipline;
+const expandedBlocks = new Set(), expandedActivities = new Set();
+const profileFor = (code) => resolveProfile(code, snapshot?.disciplines ?? []);
+const profileLabel = (code) => profileFor(code)?.label ?? code;
+const availableProfiles = () => [...Object.values(PROFILES), ...snapshot.disciplines.filter(d => !d.archived)];
 const msg = (s, err = false) => { $('status').textContent = s; $('status').dataset.state = err ? 'error' : 'ok'; };
 const error = (e) => e instanceof Error ? e.message : String(e);
 const programBy = (id) => snapshot.programs.find(p => p.id === id);
 const current = (s) => snapshot.revisions.find(r => r.id === s.current_revision_id);
 const selected = () => programBy(val('program'));
 const stateLabel = (s) => ({ draft: 'Borrador', published: 'Publicado localmente', archived: 'Archivado' }[s] ?? s);
-const activeEditor = () => !$('session-editor').hidden || !$('program-editor').hidden;
-function leave() { return !dirty || confirm('Hay cambios sin guardar. ¿Descartarlos?'); }
-function closeEditors() { dirty = false; $('session-editor').hidden = true; $('program-editor').hidden = true; $('history-panel').hidden = true; editing = undefined; editingProgram = undefined; restoreFrom = undefined; }
+const activeEditor = () => !$('session-editor').hidden || !$('program-editor').hidden || !$('discipline-editor').hidden;
+function ask(text, reason) { const d = $('action-dialog'); if (d.open)
+    return Promise.resolve(null); $('dialog-text').textContent = text; $('dialog-reason-wrap').hidden = reason === undefined; input('dialog-reason').value = reason ?? ''; d.returnValue = 'cancel'; return new Promise(resolve => { d.addEventListener('close', () => resolve(d.returnValue === 'accept' ? (reason === undefined ? '' : input('dialog-reason').value.trim() || reason) : null), { once: true }); d.showModal(); }); }
+async function leave() { return !dirty || await ask('Hay cambios sin guardar. ¿Descartarlos?') !== null; }
+function closeEditors() { dirty = false; $('session-editor').hidden = true; $('program-editor').hidden = true; $('discipline-editor').hidden = true; editingDiscipline = undefined; $('history-panel').hidden = true; editing = undefined; editingProgram = undefined; restoreFrom = undefined; }
 function setOptions() { const old = val('filter'); select('filter').replaceChildren(option('', 'Todos los programas'), ...snapshot.programs.map(p => option(p.id, p.name + (p.archived ? ' (archivado)' : '')))); select('filter').value = snapshot.programs.some(p => p.id === old) ? old : ''; }
 function displayBlocks(r) { const d = el('div'); for (const b of r.blocks) {
     const line = el('div', undefined, 'block');
-    line.append(el('strong', BLOCK_LABELS[b.type] + (b.duration_s === null ? '' : ' · ' + duration(b.duration_s))));
+    line.append(el('strong', blockName(b) + (b.duration_s === null ? '' : ' · ' + duration(b.duration_s))));
     if (b.timer)
         line.append(el('p', b.timer.mode.toUpperCase() + ' · ' + (duration(timerDuration(b.timer)) || 'Sin CAP')));
     for (const a of b.activities) {
@@ -214,7 +281,7 @@ function displayBlocks(r) { const d = el('div'); for (const b of r.blocks) {
     }
     d.append(line);
 } return d; }
-function sessionCard(s) { const r = current(s), p = programBy(s.program_id), card = el('article', undefined, 'session'); card.append(el('span', p ? PROFILES[p.sport_code].label : 'Programa desconocido', 'sport'), el('h3', r?.title ?? 'Revisión no disponible'), el('p', (p?.name ?? '') + ' · ' + stateLabel(s.status), 'muted')); if (r?.objective)
+function sessionCard(s) { const r = current(s), p = programBy(s.program_id), card = el('article', undefined, 'session'); card.append(el('span', p ? profileLabel(p.sport_code) : 'Programa desconocido', 'sport'), el('h3', r?.title ?? 'Revisión no disponible'), el('p', (p?.name ?? '') + ' · ' + stateLabel(s.status), 'muted')); if (r?.objective)
     card.append(el('p', r.objective)); if (r) {
     const d = el('details');
     d.append(el('summary', `${r.blocks.length} bloques · revisión ${r.number}`), displayBlocks(r));
@@ -233,23 +300,38 @@ function sessionCard(s) { const r = current(s), p = programBy(s.program_id), car
     actions.append(btn('Historial', () => history(s)));
     card.append(actions);
 } return card; }
-function renderCalendar() { const view = val('view'); const w = weekOf(focus); const days = view === 'day' ? [focus] : view === 'month' ? monthDays(focus) : Array.from({ length: 7 }, (_, i) => addDays(w.start, i)); $('week-title').textContent = view === 'day' ? fmt(focus) : view === 'month' ? new Intl.DateTimeFormat('es-ES', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(focus + 'T12:00:00Z')) : `Semana ${w.week} · ${w.year}`; $('week-range').textContent = view === 'week' ? `${fmt(w.start)} – ${fmt(w.end)}` : view === 'month' ? 'Selecciona un día para consultar sus sesiones' : ''; input('focus-date').value = focus; const holder = $('week'); holder.className = 'week ' + (view === 'month' ? 'month-view' : view === 'day' ? 'day-view' : ''); holder.replaceChildren(); if (view === 'month')
+function renderCalendar() { const view = val('view'), w = weekOf(focus), days = view === 'day' ? [focus] : view === 'month' ? monthDays(focus) : Array.from({ length: 7 }, (_, i) => addDays(w.start, i)); $('week-title').textContent = view === 'day' ? fmt(focus) : view === 'month' ? new Intl.DateTimeFormat('es-ES', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(focus + 'T12:00:00Z')) : `Semana ${w.week} · ${w.year}`; $('week-range').textContent = view === 'week' ? `${fmt(w.start)} – ${fmt(w.end)}` : view === 'month' ? 'Pulsa un día para consultar sus sesiones' : ''; input('focus-date').value = focus; const holder = $('week'); holder.className = 'week ' + (view === 'month' ? 'month-view' : view === 'day' ? 'day-view' : ''); holder.replaceChildren(); const groups = new Map(); for (const s of snapshot.sessions) {
+    if ((val('filter') && s.program_id !== val('filter')) || (!input('show-archived').checked && s.status === 'archived'))
+        continue;
+    const list = groups.get(s.local_date) ?? [];
+    list.push(s);
+    groups.set(s.local_date, list);
+} if (view === 'month')
     for (const s of ['L', 'M', 'X', 'J', 'V', 'S', 'D'])
         holder.append(el('span', s, 'muted session-count')); for (const day of days) {
-    const col = el('section', undefined, 'day' + (day.slice(0, 7) !== focus.slice(0, 7) && view === 'month' ? ' outside' : ''));
+    const sessions = groups.get(day) ?? [], col = el('section', undefined, 'day' + (day.slice(0, 7) !== focus.slice(0, 7) && view === 'month' ? ' outside' : ''));
     const button = btn(view === 'month' ? day.slice(8) : fmt(day), () => { if (view === 'month') {
         focus = day;
         select('view').value = 'day';
         renderCalendar();
     }
     else
-        openSession(undefined, day); }, 'day-button');
-    button.setAttribute('aria-label', view === 'month' ? fmt(day) : 'Nueva sesión ' + fmt(day));
+        void openSession(undefined, day); }, 'day-button');
+    button.setAttribute('aria-label', view === 'month' ? `${fmt(day)}: ${sessions.length} sesiones` : 'Nueva sesión ' + fmt(day));
     button.setAttribute('aria-pressed', String(day === focus));
     col.append(button);
-    const sessions = snapshot.sessions.filter(s => s.local_date === day && (!val('filter') || s.program_id === val('filter')) && (input('show-archived').checked || s.status !== 'archived'));
-    if (view === 'month')
-        col.append(el('p', `${sessions.length} sesión${sessions.length === 1 ? '' : 'es'}`, 'session-count'));
+    if (view === 'month') {
+        if (sessions.length) {
+            const marks = el('span', undefined, 'month-marks');
+            for (const code of [...new Set(sessions.map(s => programBy(s.program_id)?.sport_code ?? 'other'))].slice(0, 3)) {
+                const dot = el('span', undefined, 'sport-dot');
+                dot.style.backgroundColor = disciplineColor(code);
+                dot.title = profileLabel(code);
+                marks.append(dot);
+            }
+            button.append(marks, el('span', String(sessions.length), 'month-count'));
+        }
+    }
     else {
         if (!sessions.length)
             col.append(el('p', 'Sin sesiones', 'muted empty'));
@@ -257,23 +339,73 @@ function renderCalendar() { const view = val('view'); const w = weekOf(focus); c
             col.append(sessionCard(s));
     }
     holder.append(col);
+} if (view === 'month') {
+    const legend = el('div', undefined, 'month-legend');
+    for (const code of [...new Set(days.flatMap(day => (groups.get(day) ?? []).map(s => programBy(s.program_id)?.sport_code ?? 'other')))]) {
+        const item = el('span'), dot = el('span', undefined, 'sport-dot');
+        dot.style.backgroundColor = disciplineColor(code);
+        item.append(dot, document.createTextNode(profileLabel(code)));
+        legend.append(item);
+    }
+    if (legend.childNodes.length)
+        holder.append(legend);
 } }
 function renderPrograms() { const box = $('program-list'); box.replaceChildren(); for (const p of snapshot.programs) {
     const c = el('article', undefined, 'program-card');
-    c.append(el('h3', p.name), el('p', `${PROFILES[p.sport_code].label} · ${p.archived ? 'Archivado' : 'Activo'} · ${snapshot.sessions.filter(s => s.program_id === p.id).length} sesiones`, 'muted'), el('p', p.objective));
+    c.append(el('h3', p.name), el('p', `${profileLabel(p.sport_code)} · ${p.archived ? 'Archivado' : 'Activo'} · ${snapshot.sessions.filter(s => s.program_id === p.id).length} sesiones`, 'muted'), el('p', p.objective));
     const actions = el('div', undefined, 'toolbar');
     actions.append(btn('Editar programa', () => openProgram(p)), btn(p.archived ? 'Reactivar programa' : 'Archivar programa', () => void archiveProgram(p), p.archived ? '' : 'danger'));
     c.append(actions);
     box.append(c);
 } }
-function render() { setOptions(); renderCalendar(); renderPrograms(); $('program-count').textContent = String(snapshot.programs.filter(p => !p.archived).length); $('session-count').textContent = String(snapshot.sessions.filter(s => s.status === 'draft').length); $('event-count').textContent = String(snapshot.events.length); }
+function renderDisciplines() { const box = $('discipline-list'); box.replaceChildren(); for (const p of Object.values(PROFILES)) {
+    const card = el('article', undefined, 'program-card');
+    card.append(el('strong', p.label), el('p', 'Perfil incorporado · ' + p.description, 'muted'));
+    box.append(card);
+} for (const d of snapshot.disciplines) {
+    const card = el('article', undefined, 'program-card');
+    card.append(el('h3', d.label), el('p', `${d.archived ? 'Archivada' : 'Activa'} · revisión ${d.revision}`, 'muted'), el('p', d.description), el('p', d.allowedBlockTypes.map(t => BLOCK_LABELS[t]).join(' · '), 'muted'));
+    const tools = el('div', undefined, 'toolbar');
+    tools.append(btn('Editar disciplina', () => void openDiscipline(d)), btn(d.archived ? 'Reactivar disciplina' : 'Archivar disciplina', () => void toggleDiscipline(d), d.archived ? '' : 'danger'));
+    card.append(tools);
+    box.append(card);
+} }
+async function openDiscipline(d) { if (!snapshot || busy || !await leave())
+    return; closeEditors(); editingDiscipline = d; $('discipline-editor').hidden = false; $('discipline-heading').textContent = d ? 'Editar disciplina' : 'Nueva disciplina'; input('discipline-name').value = d?.label ?? ''; input('discipline-description').value = d?.description ?? ''; $('discipline-error').textContent = ''; const types = $('discipline-types'); types.replaceChildren(); for (const [code, name] of Object.entries(BLOCK_LABELS)) {
+    const check = el('input');
+    check.type = 'checkbox';
+    check.value = code;
+    check.checked = d ? d.allowedBlockTypes.includes(code) : true;
+    check.disabled = !!d && check.checked;
+    const l = label(name, check);
+    l.className = 'type-option';
+    types.append(l);
+} const unitBox = $('discipline-units'); unitBox.replaceChildren(); for (const u of units) {
+    const check = el('input');
+    check.type = 'checkbox';
+    check.value = u;
+    check.checked = d ? (d.allowedUnits ?? units).includes(u) : true;
+    check.disabled = !!d && check.checked;
+    const l = label(unitOptions[u], check);
+    l.className = 'type-option';
+    unitBox.append(l);
+} $('discipline-editor').scrollIntoView({ block: 'start' }); }
+$('discipline-form').addEventListener('submit', e => { e.preventDefault(); const d = editingDiscipline, types = Array.from($('discipline-types').querySelectorAll('input:checked')).map(x => x.value); void write(() => repo.saveDiscipline(tenant, { label: val('discipline-name'), description: val('discipline-description'), allowedBlockTypes: types, allowedUnits: Array.from($('discipline-units').querySelectorAll('input:checked')).map(x => x.value), archived: d?.archived }, d?.code, d?.revision), 'Disciplina guardada y evento registrado.'); });
+async function toggleDiscipline(d) { if (busy || !await leave() || await ask(d.archived ? '¿Reactivar disciplina?' : '¿Archivar disciplina? Se conserva el histórico.') === null)
+    return; await write(() => repo.saveDiscipline(tenant, { ...d, allowedBlockTypes: [...d.allowedBlockTypes], allowedUnits: [...(d.allowedUnits ?? units)], archived: !d.archived }, d.code, d.revision), 'Disciplina actualizada.'); }
+$('new-discipline').onclick = () => void openDiscipline();
+$('cancel-discipline').onclick = async () => { if (!busy && await leave())
+    closeEditors(); };
+$('discipline-form').addEventListener('input', () => { dirty = true; });
+function render() { setOptions(); renderCalendar(); renderPrograms(); renderDisciplines(); $('program-count').textContent = String(snapshot.programs.filter(p => !p.archived).length); $('session-count').textContent = String(snapshot.sessions.filter(s => s.status === 'draft').length); $('event-count').textContent = String(snapshot.events.length); }
 async function refresh() { snapshot = await repo.snapshot(tenant); render(); }
-function showSection(programs) { if (!snapshot || busy || !leave())
+async function showSection(programs) { if (!snapshot || busy || !await leave())
     return; closeEditors(); $('calendar-panel').hidden = programs; $('programs-panel').hidden = !programs; $('tab-calendar').className = programs ? '' : 'primary'; $('tab-programs').className = programs ? 'primary' : ''; }
-function openProgram(p) { if (!snapshot || busy || !leave())
-    return; closeEditors(); editingProgram = p; $('program-editor').hidden = false; $('program-heading').textContent = p ? 'Editar programa' : 'Nuevo programa'; input('program-name').value = p?.name ?? ''; select('sport').value = p?.sport_code ?? 'crossfit'; select('sport').disabled = !!p && snapshot.sessions.some(s => s.program_id === p.id); input('program-objective').value = p?.objective ?? ''; $('program-editor').scrollIntoView({ block: 'start' }); }
+async function openProgram(p) { if (!snapshot || busy || !await leave())
+    return; closeEditors(); editingProgram = p; $('program-editor').hidden = false; $('program-heading').textContent = p ? 'Editar programa' : 'Nuevo programa'; input('program-name').value = p?.name ?? ''; select('sport').replaceChildren(...availableProfiles().map(x => option(x.code, x.label))); if (p && !availableProfiles().some(x => x.code === p.sport_code))
+    select('sport').append(option(p.sport_code, profileLabel(p.sport_code) + ' (archivada)')); select('sport').value = p?.sport_code ?? 'crossfit'; select('sport').disabled = !!p && snapshot.sessions.some(s => s.program_id === p.id); input('program-objective').value = p?.objective ?? ''; $('program-editor').scrollIntoView({ block: 'start' }); }
 async function write(fn, success, close = true) { if (busy)
-    return; busy = true; const buttons = Array.from(document.querySelectorAll('button,input,select,textarea')); const old = buttons.map(b => b.disabled); buttons.forEach(b => b.disabled = true); msg('Guardando…'); $('editor-error').textContent = ''; try {
+    return; busy = true; const buttons = Array.from(document.querySelectorAll('button,input,select,textarea')); const old = buttons.map(b => b.disabled); buttons.forEach(b => b.disabled = true); msg('Guardando…'); $('editor-error').textContent = ''; $('discipline-error').textContent = ''; try {
     await fn();
     if (close)
         closeEditors();
@@ -288,25 +420,33 @@ async function write(fn, success, close = true) { if (busy)
 catch (e) {
     msg(error(e), true);
     $('editor-error').textContent = error(e);
+    $('discipline-error').textContent = error(e);
 }
 finally {
     busy = false;
     buttons.forEach((b, i) => b.disabled = old[i] ?? false);
 } }
 $('program-form').addEventListener('submit', e => { e.preventDefault(); const p = editingProgram; void write(() => repo.saveProgram(tenant, { name: val('program-name'), sport_code: val('sport'), objective: val('program-objective'), archived: p?.archived }, p?.id, p ? (p.version ?? 1) : undefined), 'Programa guardado y evento registrado.'); });
-async function archiveProgram(p) { if (busy || !leave() || !confirm(p.archived ? '¿Reactivar programa?' : '¿Archivar programa? Se mantienen todas sus sesiones y revisiones.'))
+async function archiveProgram(p) { if (busy || !await leave() || await ask(p.archived ? '¿Reactivar programa?' : '¿Archivar programa? Se mantienen todas sus sesiones y revisiones.') === null)
     return; await write(() => repo.saveProgram(tenant, { ...p, archived: !p.archived }, p.id, p.version ?? 1), 'Programa actualizado.'); }
-function updateProfile() { $('profile-description').textContent = selected() ? PROFILES[selected().sport_code].description : ''; }
-function openSession(s, day = focus, from) { if (!snapshot || busy || !leave())
+function updateProfile() { $('profile-description').textContent = selected() ? profileFor(selected().sport_code)?.description ?? '' : ''; }
+async function openSession(s, day = focus, from) { if (!snapshot || busy || !await leave())
     return; closeEditors(); const r = from ?? (s ? current(s) : undefined); const candidates = snapshot.programs.filter(p => !p.archived && (!s || p.sport_code === current(s)?.sport_code)); if (!candidates.length) {
     msg('Crea o reactiva un programa compatible antes de editar.', true);
     return;
-} editing = s; restoreFrom = from; $('session-editor').hidden = false; $('editor-heading').textContent = from ? 'Restaurar revisión como borrador' : s ? 'Editar sesión' : 'Nueva sesión'; $('edit-state').textContent = s ? `Revisión actual ${current(s)?.number ?? '?'}` : 'Sin guardar'; select('program').replaceChildren(...candidates.map(p => option(p.id, p.name))); select('program').value = candidates.some(p => p.id === (r?.program_id ?? s?.program_id)) ? (r?.program_id ?? s?.program_id) : candidates.some(p => p.id === val('filter')) ? val('filter') : candidates[0].id; previousProgram = val('program'); input('date').value = r?.local_date ?? s?.local_date ?? day; input('title').value = r?.title ?? ''; input('objective').value = r?.objective ?? ''; input('reason').value = from ? `Restaurar revisión ${from.number}` : ''; input('reason').required = !!s; blocks = structuredClone(r?.blocks ?? []); updateProfile(); renderBlocks(); $('editor-error').textContent = ''; $('session-editor').scrollIntoView({ block: 'start' }); dirty = false; }
+} editing = s; restoreFrom = from; $('session-editor').hidden = false; $('editor-heading').textContent = from ? 'Restaurar revisión como borrador' : s ? 'Editar sesión' : 'Nueva sesión'; $('edit-state').textContent = s ? `Revisión actual ${current(s)?.number ?? '?'}` : 'Sin guardar'; select('program').replaceChildren(...candidates.map(p => option(p.id, p.name))); select('program').value = candidates.some(p => p.id === (r?.program_id ?? s?.program_id)) ? (r?.program_id ?? s?.program_id) : candidates.some(p => p.id === val('filter')) ? val('filter') : candidates[0].id; previousProgram = val('program'); input('date').value = r?.local_date ?? s?.local_date ?? day; input('title').value = r?.title ?? ''; input('objective').value = r?.objective ?? ''; input('reason').value = from ? `Restaurar revisión ${from.number}` : ''; input('reason').required = false; $('reason-field').hidden = !s; blocks = structuredClone(r?.blocks ?? []); expandedBlocks.clear(); expandedActivities.clear(); $('example').hidden = !['crossfit', 'rugby'].includes(selected()?.sport_code ?? ''); updateProfile(); renderBlocks(); $('editor-error').textContent = ''; $('session-editor').scrollIntoView({ block: 'start' }); dirty = false; }
 function reindex() { blocks.forEach((b, i) => { b.position = i; b.activities.forEach((a, j) => a.position = j); }); }
 function move(a, i, n) { if (i + n < 0 || i + n >= a.length)
     return; [a[i], a[i + n]] = [a[i + n], a[i]]; dirty = true; reindex(); renderBlocks(); }
 function structural(fn) { fn(); dirty = true; reindex(); renderBlocks(); }
 const numberField = (value, on) => { const n = field(value === undefined ? '' : String(value), 'number', s => on(s === '' ? undefined : Number(s))); n.step = 'any'; n.min = '0'; return n; };
+function timeFields(name, value, on) { const wrap = el('fieldset', undefined, 'time-fields'); wrap.append(el('legend', name)); const [m, s] = splitSeconds(value); const a = field(m, 'number', () => update()), b = field(s, 'number', () => update()); a.min = '0'; a.max = '1440'; a.step = '1'; a.inputMode = 'numeric'; b.min = '0'; b.max = '59'; b.step = '1'; b.inputMode = 'numeric'; function update() { on(joinSeconds(a.value, b.value)); updateSummary(); } wrap.append(label('Min', a), label('Seg', b)); return wrap; }
+function updateSummary() { const t = summarizeBlocks(blocks); $('session-summary').textContent = `${t.blocks} bloques · ${t.activities} ejercicios · Duración indicada: ${duration(t.seconds)}${t.unknown ? ` (+ ${t.unknown} sin duración)` : ''}`; }
+function fold(tag, id, open, content, summary) { const d = el('details', undefined, tag); d.open = open.has(id); const caption = el('summary', summary); d.append(caption, content); d.addEventListener('toggle', () => { if (!d.isConnected)
+    return; if (d.open)
+    open.add(id);
+else
+    open.delete(id); }); return d; }
 function makeTimer(mode) { switch (mode) {
     case 'amrap': return { mode, duration_s: 480 };
     case 'fortime': return { mode, cap_s: 0 };
@@ -316,29 +456,31 @@ function makeTimer(mode) { switch (mode) {
 function renderTimer(b, box) { const modes = [['', 'Sin cronómetro'], ['amrap', 'AMRAP'], ['fortime', 'FOR TIME'], ['emom', 'EMOM'], ['tabata', 'TABATA']]; box.append(label('Formato', choose(b.timer?.mode ?? '', modes, v => structural(() => { b.timer = makeTimer(v); })))); if (!b.timer)
     return; const t = b.timer; const keys = { duration_s: 'Duración (s)', cap_s: 'CAP (s, 0 = sin límite)', target_rounds: 'Rondas objetivo (opcional)', intervals: 'Intervalos', interval_s: 'Intervalo (s)', blocks: 'Bloques', rounds_per_block: 'Rondas por bloque', work_s: 'Trabajo (s)', rest_s: 'Descanso (s)', between_blocks_s: 'Pausa entre bloques (s)' }; const row = el('div', undefined, 'field-row'); for (const key of [...Object.keys(t).filter(k => k !== 'mode'), ...(t.mode === 'fortime' && !('target_rounds' in t) ? ['target_rounds'] : [])]) {
     const raw = t;
-    row.append(label(keys[key] ?? key, numberField(raw[key], v => { if (key === 'target_rounds' && v === undefined)
+    const change = (v) => { if (key === 'target_rounds' && v === undefined)
         delete raw[key];
     else
-        raw[key] = v ?? NaN; })));
+        raw[key] = v ?? NaN; };
+    row.append(key.endsWith('_s') ? timeFields((keys[key] ?? key).replace(' (s)', '').replace('(s, 0', '(0'), raw[key], change) : label(keys[key] ?? key, numberField(raw[key], change)));
 } box.append(row); }
-function renderBlocks() { const box = $('blocks'); box.replaceChildren(); const p = selected(); if (!p)
+function renderBlocks() { const box = $('blocks'); box.replaceChildren(); const p = selected(), profile = p && profileFor(p.sport_code); updateSummary(); if (!p || !profile)
     return; for (const [i, b] of blocks.entries()) {
-    const c = el('section', undefined, 'block-editor');
-    const head = el('div', undefined, 'toolbar');
-    head.append(el('strong', `Bloque ${i + 1}`), btn('↑', () => move(blocks, i, -1)), btn('↓', () => move(blocks, i, 1)), btn('Eliminar bloque', () => { if (confirm('¿Eliminar este bloque del borrador?'))
+    const c = el('div', undefined, 'fold-body');
+    const head = el('div', undefined, 'toolbar compact-tools');
+    head.append(btn('↑', () => move(blocks, i, -1)), btn('↓', () => move(blocks, i, 1)), btn('Eliminar bloque', async () => { if (await ask('¿Eliminar este bloque del borrador?') !== null)
         structural(() => blocks.splice(i, 1)); }, 'danger'));
-    c.append(head, label('Tipo', choose(b.type, PROFILES[p.sport_code].allowedBlockTypes.map(t => [t, BLOCK_LABELS[t]]), v => { if (b.timer && v !== 'wod' && !confirm('Cambiar el tipo eliminará la configuración del cronómetro. ¿Continuar?')) {
+    c.append(head, label('Tipo', choose(b.type, profile.allowedBlockTypes.map(t => [t, BLOCK_LABELS[t]]), async (v) => { if (b.timer && v !== 'wod' && await ask('Cambiar el tipo eliminará el cronómetro. ¿Continuar?') === null) {
         renderBlocks();
         return;
     } structural(() => { b.type = v; if (v !== 'wod')
-        delete b.timer; }); })), label('Duración (s, opcional)', numberField(b.duration_s ?? undefined, v => b.duration_s = v ?? null)));
+        delete b.timer; }); })), label('Nombre del bloque (opcional)', field(b.label ?? '', 'text', v => { b.label = v.trim() || undefined; }, 100)), timeFields('Duración del bloque (opcional)', b.duration_s, v => b.duration_s = v ?? null));
     if (b.type === 'wod' && p.sport_code === 'crossfit')
         renderTimer(b, c);
     for (const [j, a] of b.activities.entries()) {
-        const item = el('section', undefined, 'activity-editor');
-        const tools = el('div', undefined, 'toolbar');
-        tools.append(el('strong', `Ejercicio ${j + 1}`), btn('↑', () => move(b.activities, j, -1)), btn('↓', () => move(b.activities, j, 1)), btn('Eliminar ejercicio', () => structural(() => b.activities.splice(j, 1)), 'danger'));
-        item.append(tools, label('Nombre', field(a.name, 'text', v => a.name = v, 140)), label('Descanso (s, opcional)', numberField(a.rest_s, v => a.rest_s = v)));
+        const item = el('div', undefined, 'fold-body');
+        const tools = el('div', undefined, 'toolbar compact-tools');
+        tools.append(btn('↑', () => move(b.activities, j, -1)), btn('↓', () => move(b.activities, j, 1)), btn('Eliminar ejercicio', async () => { if (await ask('¿Eliminar este ejercicio?') !== null)
+            structural(() => b.activities.splice(j, 1)); }, 'danger'));
+        item.append(tools, label('Nombre', field(a.name, 'text', v => a.name = v, 140)), timeFields('Descanso (opcional)', a.rest_s, v => a.rest_s = v));
         const notes = el('textarea');
         notes.value = a.notes ?? '';
         notes.maxLength = 2000;
@@ -347,48 +489,66 @@ function renderBlocks() { const box = $('blocks'); box.replaceChildren(); const 
         item.append(label('Notas', notes));
         for (const [qIndex, q] of a.quantities.entries()) {
             const qr = el('div', undefined, 'quantity-row');
-            qr.append(label('Cantidad', numberField(q.value, v => q.value = v ?? NaN)), label('Unidad', choose(q.unit, units.map(u => [u, unitLabels[u]]), v => q.unit = v)), btn('×', () => structural(() => a.quantities.splice(qIndex, 1))));
+            qr.append(label('Cantidad', numberField(q.value, v => q.value = v ?? NaN)), label('Unidad', choose(q.unit, (profile.allowedUnits ?? units).map(u => [u, unitOptions[u]]), v => q.unit = v)), btn('×', () => structural(() => a.quantities.splice(qIndex, 1))));
             item.append(qr);
         }
         item.append(btn('+ Cantidad', () => { if (a.quantities.length < 20)
-            structural(() => a.quantities.push({ value: 1, unit: 'reps' })); }));
-        c.append(item);
+            structural(() => a.quantities.push({ value: 1, unit: (profile.allowedUnits ?? units).includes('reps') ? 'reps' : (profile.allowedUnits ?? units)[0] })); }));
+        const activity = fold('activity-editor', a.id, expandedActivities, item, `${j + 1}. ${a.name || 'Nuevo ejercicio'}`);
+        item.addEventListener('input', () => { activity.querySelector('summary').textContent = `${j + 1}. ${a.name || 'Nuevo ejercicio'}`; });
+        c.append(activity);
     }
     c.append(btn('+ Ejercicio', () => { if (b.activities.length < 100)
-        structural(() => b.activities.push({ id: uuid(), position: b.activities.length, name: '', quantities: [] })); }));
-    box.append(c);
+        structural(() => { const id = uuid(); expandedActivities.add(id); b.activities.push({ id, position: b.activities.length, name: '', quantities: [] }); }); }));
+    const block = fold('block-editor', b.id, expandedBlocks, c, `${i + 1}. ${blockName(b)} · ${b.activities.length} ejercicios`);
+    c.addEventListener('input', () => { block.querySelector('summary').textContent = `${i + 1}. ${blockName(b)} · ${b.activities.length} ejercicios`; updateSummary(); });
+    box.append(block);
 } }
 function draft() { return { tenant_id: tenant, program_id: val('program'), local_date: val('date'), title: val('title'), objective: val('objective'), blocks: structuredClone(blocks) }; }
-$('draft-form').addEventListener('submit', e => { e.preventDefault(); const d = draft(), s = editing, reason = val('reason'); void write(async () => { if (s)
+$('draft-form').noValidate = true;
+$('draft-form').addEventListener('submit', e => { e.preventDefault(); const invalid = Array.from($('draft-form').querySelectorAll('input')).find(i => i.willValidate && !i.validity.valid); if (invalid) {
+    let node = invalid.parentElement;
+    while (node) {
+        if (node instanceof HTMLDetailsElement)
+            node.open = true;
+        node = node.parentElement;
+    }
+    invalid.reportValidity();
+    return;
+} const d = draft(), s = editing, reason = val('reason').trim() || (restoreFrom ? `Restaurar revisión ${restoreFrom.number}` : 'Edición de sesión'); void write(async () => { if (s)
     await repo.revise(d, s.id, s.current_revision_id, restoreFrom || s.status === 'archived' ? 'restored' : 'updated', reason);
 else
     await repo.create(d); focus = d.local_date; select('view').value = 'week'; $('calendar-panel').hidden = false; $('programs-panel').hidden = true; $('tab-calendar').className = 'primary'; $('tab-programs').className = ''; }, 'Borrador guardado y evento registrado.'); });
-async function transition(s, action) { if (busy || !leave())
+async function transition(s, action) { if (busy || !await leave())
     return; const r = current(s); if (!r)
-    return; const reason = prompt(action === 'published' ? 'Publicación local. Motivo:' : action === 'archived' ? 'Archivado sin borrar. Motivo:' : 'Restauración como borrador. Motivo:'); if (reason === null)
+    return; const reason = await ask(action === 'published' ? '¿Publicar localmente?' : action === 'archived' ? '¿Archivar sin borrar?' : '¿Restaurar como borrador?', action === 'published' ? 'Publicación local' : action === 'archived' ? 'Archivado de sesión' : 'Restauración como borrador'); if (reason === null)
     return; await write(() => repo.revise({ tenant_id: tenant, program_id: s.program_id, local_date: s.local_date, title: r.title, objective: r.objective, blocks: r.blocks }, s.id, s.current_revision_id, action, reason), 'Estado actualizado; revisión y evento registrados.'); }
-function history(s) { if (busy || !leave())
+async function history(s) { if (busy || !await leave())
     return; closeEditors(); const box = $('history-list'); box.replaceChildren(); const list = snapshot.revisions.filter(r => r.session_id === s.id).sort((a, b) => b.number - a.number); for (const r of list) {
     const card = el('article', undefined, 'revision-card');
-    card.append(el('h3', `Revisión ${r.number} · ${stateLabel(r.state)}`), el('p', r.title), el('p', `${r.local_date ?? s.local_date} · ${new Date(r.created_at).toLocaleString('es-ES')}`, 'muted'), el('p', r.reason), el('p', r.objective), displayBlocks(r));
+    card.append(el('h3', `Revisión ${r.number} · ${stateLabel(r.state)}`), el('p', r.title), el('p', r.sport_label ?? profileLabel(r.sport_code), 'muted'), el('p', `${r.local_date ?? s.local_date} · ${new Date(r.created_at).toLocaleString('es-ES')}`, 'muted'), el('p', r.reason), el('p', r.objective), displayBlocks(r));
     if (!programBy(s.program_id)?.archived)
         card.append(btn('Recuperar como nuevo borrador', () => openSession(s, s.local_date, r)));
     box.append(card);
 } $('history-panel').hidden = false; $('history-panel').scrollIntoView({ block: 'start' }); }
-select('program').onchange = () => { const p = selected(), old = programBy(previousProgram); if (p && old && p.sport_code !== old.sport_code && blocks.length) {
-    if (!confirm('El cambio de disciplina requiere empezar los bloques de nuevo. ¿Continuar?')) {
+select('program').onchange = async () => { const p = selected(), old = programBy(previousProgram); if (p && old && p.sport_code !== old.sport_code && blocks.length) {
+    if (await ask('El cambio de disciplina requiere empezar los bloques de nuevo. ¿Continuar?') === null) {
         select('program').value = previousProgram;
         return;
     }
     blocks = [];
-} previousProgram = val('program'); dirty = true; updateProfile(); renderBlocks(); };
-$('example').onclick = () => { const p = selected(); if (p && (!blocks.length || confirm('¿Sustituir los bloques actuales por ejemplos sintéticos?')))
-    structural(() => blocks = demoBlocks(p.sport_code)); };
+} previousProgram = val('program'); $('example').hidden = !['crossfit', 'rugby'].includes(p?.sport_code ?? ''); dirty = true; updateProfile(); renderBlocks(); };
+$('example').onclick = async () => { const p = selected(); if (p && (!blocks.length || await ask('¿Sustituir los bloques actuales por ejemplos sintéticos?') !== null))
+    structural(() => { blocks = demoBlocks(p.sport_code); for (const b of blocks) {
+        expandedBlocks.add(b.id);
+        for (const a of b.activities)
+            expandedActivities.add(a.id);
+    } }); };
 $('add-block').onclick = () => { const p = selected(); if (p && blocks.length < 50)
-    structural(() => blocks.push({ id: uuid(), position: blocks.length, type: 'warmup', duration_s: null, profile_version: 1, activities: [] })); };
+    structural(() => { const id = uuid(); expandedBlocks.add(id); blocks.push({ id, position: blocks.length, type: profileFor(p.sport_code)?.allowedBlockTypes[0] ?? 'other', duration_s: null, profile_version: 1, activities: [] }); }); };
 for (const id of ['draft-form', 'program-form'])
     $(id).addEventListener('input', () => { dirty = true; });
-$('cancel-session').onclick = $('cancel-program').onclick = () => { if (!busy && leave())
+$('cancel-session').onclick = $('cancel-program').onclick = async () => { if (!busy && await leave())
     closeEditors(); };
 $('close-history').onclick = () => { $('history-panel').hidden = true; };
 $('tab-calendar').onclick = () => showSection(false);
