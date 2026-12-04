@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nxJqnGAXg/c/ZWMwkOUK7oNrWPdJHFXoMrc80s9NLIU='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Copia local · Planner</title>
+<style>
+:root{color-scheme:light dark;font:17px/1.5 system-ui,sans-serif}
+body{max-width:38rem;margin:10vh auto;padding:0 20px}
+button,a{font:inherit;padding:.6em .8em;min-height:44px}
+a[download]{display:inline-block} a[hidden]{display:none}
+</style>
+<h1>Copia local de Planner</h1>
+<p>Guarda primero cualquier edición pendiente en Planner. Abre esta página en el mismo navegador y perfil donde están tus planes.</p>
+<p>La copia se prepara y guarda en tu dispositivo. Esta página no sube ni cambia tus datos.</p>
+<button type="button" id="prepare">Preparar copia</button>
+<p role="status" id="status"></p>
+<a id="save" download hidden>Guardar copia JSON</a>
+<script>
+'use strict';
+const stores = ['organizations','programs','sessions','revisions','templates','events','settings'];
+const prepare = document.querySelector('#prepare');
+const save = document.querySelector('#save');
+const status = document.querySelector('#status');
+let download;
+const read = request => new Promise((ok,fail)=>{
+    request.onsuccess = () => ok(request.result);
+    request.onerror = () => fail(Error('No se pudieron leer los datos.'));
+});
+async function snapshot() {
+    const db = await new Promise((ok,fail)=>{
+        const request = indexedDB.open('sport-suite-planner-v1');
+        let refused = false;
+        request.onupgradeneeded = () => {
+            refused = true;
+            request.transaction.abort();
+        };
+        request.onblocked = () => {
+            refused = true;
+            fail(Error('Cierra Planner y vuelve a intentarlo.'));
+        };
+        request.onsuccess = () => refused ? request.result.close() : ok(request.result);
+        request.onerror = () => fail(Error(refused
+            ? 'No hay datos de Planner en este navegador o perfil. No se ha generado una copia.'
+            : 'No se pudo acceder al almacenamiento de Planner.'));
+    });
+    try {
+        if (db.version !== 1 || stores.some(s=>!db.objectStoreNames.contains(s)))
+            throw Error('La base de Planner no coincide con la versión esperada.');
+        const tx = db.transaction(stores,'readonly');
+        const done = new Promise((ok,fail)=>{
+            tx.oncomplete = ok;
+            tx.onabort = () => fail(Error('La lectura se interrumpió.'));
+        });
+        const [pairs] = await Promise.all([Promise.all(stores.map(async s=>
+            [s,await read(tx.objectStore(s).getAll())])), done]);
+        return Object.fromEntries(pairs);
+    } finally {db.close();}
+}
+prepare.addEventListener('click',async ()=>{
+    prepare.disabled = true;
+    save.hidden = true;
+    save.removeAttribute('href');
+    if (download) URL.revokeObjectURL(download);
+    status.textContent = 'Leyendo los datos locales…';
+    try {
+        const data = await snapshot();
+        if (data.organizations.length !== 1 || !data.settings.some(s=>s.id==='initialized' && s.schema_version===1))
+            throw Error('No se encontró una instalación completa de Planner en este navegador.');
+        if (data.settings.some(s=>s.id==='__planner_pre_restore__'))
+            throw Error('Esta instalación ya usa la restauración de Alpha 3. Exporta la copia desde el menú de Planner.');
+        const exported_at = new Date().toISOString();
+        const value = {format:'sport-suite-planner-backup',format_version:1,schema_version:1,exported_at,data};
+        const file = new Blob([JSON.stringify(value)],{type:'application/json'});
+        if (file.size>32*1024*1024)
+            throw Error('La copia supera el límite de 32 MB. No se ha generado un archivo incompatible.');
+        download = URL.createObjectURL(file);
+        save.href = download;
+        save.download = 'planner-copia-' + exported_at.slice(0,10) + '.json';
+        save.hidden = false;
+        status.textContent = 'Copia preparada: ' + data.sessions.length + ' sesiones, ' + data.revisions.length +
+            ' revisiones y ' + data.programs.length + ' programas. Comprueba que coinciden con este navegador antes de guardarla.';
+    } catch (e) {status.textContent = e.message;}
+    finally {prepare.disabled = false;}
+});
+</script>
+</html>
