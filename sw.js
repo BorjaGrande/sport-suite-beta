@@ -1,6 +1,6 @@
 'use strict';
 // This prefix belongs only to Planner's current service worker scope.
-const BUILD = '0.1.0-alpha.3';
+const BUILD = '0.1.0-alpha.3.1';
 const base = new URL('./', self.registration.scope);
 const family = 'sport-planner:' + base.pathname + ':';
 const cacheName = family + BUILD;
